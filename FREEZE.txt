@@ -1,0 +1,105 @@
+FREEZE: shipwrecks_1212, declination-corrected matching of WWI loss reports to charted wrecks
+Frozen 2026-12-12, before any reported position was compared with any wreck position.
+Input hashes: data_raw/SHA256SUMS. Any later change goes into FREEZE_AMENDMENTS.txt, with the date and the reason, and is reported as post-freeze.
+
+0. QUESTION
+HMSO "British Vessels Lost at Sea 1914-18" (1919) gives most losses as "D miles BEARING from LANDMARK".
+Q1 (primary): is the reported position closer to the surveyed wreck when the bearing is read as MAGNETIC
+(rotated by that year's declination) than when it is read as TRUE?
+Q2: does the reading change blind recovery of the wreck among all charted wrecks?
+Q3: ranked archival candidates for unnamed charted wrecks, each with a calibrated probability.
+
+1. DATA (frozen files)
+- Loss reports: naval-history.net transcription of the HMSO 1919 list of British merchant vessels lost,
+  1914-16, 1917, 1918 (data_raw/nh/*.htm). Only the facts are extracted: name, grt, date, range, bearing, landmark, cause.
+- Wrecks: UKHO wreck data served by EMODnet Human Activities, layer emodnet:wwshipwrecks, OGL v3 (data_raw/ukho_wwshipwrecks_all.json).
+- Gazetteer: GeoNames country dumps GB IE FR NL BE NO DK DE IM JE GG (CC BY 4.0).
+- Declination: IGRF-14 (ppigrf). Sensitivity check only: gufm1.
+- Region: 47.0-62.0 N, 12.0 W-10.0 E. A loss is in scope if both its landmark and its predicted position fall inside the region.
+
+2. PARSING (src/parse_hmso.py)
+- Entry pattern: NAME, [type,] N,NNNgrt, [defensively-armed,] D Month YYYY, <place>, <cause...>.
+- The place must match "<range> miles <bearing> (from|of|off) <landmark>". Ranges are numbers, with fractions ½ ¼ ¾ allowed.
+  "off X", "near X", lat/lon text, or no bearing: excluded from Q1/Q2, kept out of Q3.
+- Bearing: 32-point compass with quarter points (N, N by E, NNE, NE by N ... ; "E ¾ N" etc.), converted to degrees.
+  An explicit "NNN deg" bearing is accepted as written.
+- Range unit: nautical miles. Sensitivity check only: statute miles.
+- Range >= 0.5 nm, and range <= 150 nm.
+
+3. LANDMARK GEOCODING (src/gazetteer.py), done without looking at any wreck position
+- Normalisation: LH/Lt -> lighthouse, LV/L.V. -> lightvessel, C -> Cape, Pt -> Point, Hd -> Head, I/Is -> Island,
+  St -> Saint/St; "the" removed; case-folded.
+- Lookup: GeoNames name and alternate names, inside the region.
+  Feature priority: CAPE, PT, PROM, HDLD, LTHSE, ISL, ISLS, RK, RKS, BNK/SHOL (for banks and lightvessels named after a bank),
+  then populated places (P) and harbours (HBR, PRT), then anything else.
+- The match is taken from the highest-priority feature class that has one. If that class holds two or more matches more than 10 km apart,
+  the landmark is AMBIGUOUS and the entry is excluded.
+- Unresolved landmarks are excluded. Positions are not hand-entered.
+
+4. MAGNETIC READING
+D = IGRF-14 declination (east positive) at the landmark on the loss date.
+true_bearing_mag = compass_bearing + D. true_bearing_true = compass_bearing.
+Positions are computed with the WGS84 forward geodesic (pyproj Geod) from the landmark.
+Placebo ("anti"): true_bearing_anti = compass_bearing - D. This is an equal-sized rotation the wrong way.
+
+5. LINK TO A UKHO WRECK (the controls)
+- Name: uppercase, punctuation removed, prefixes SS/HMS/HMT/SV/MV/HMD removed. Names must be equal, or have a
+  Levenshtein distance of 1 when the name is 7 characters or longer.
+- Date: UKHO date_sunk within ±3 days of the HMSO date. If date_sunk is n/a, the UKHO year must match and only one UKHO candidate may exist.
+- The link must be unique on both sides. Ties are excluded.
+- DETECTED: original_s or last_senso is one of {acoustic sensor, video sensor, diver sighting, physical snag, magnetic sensor,
+  Photo-plots, LIDAR, Satellite Imagery}, or last_detec is a year. "Reported Sinking", "observed sinking" and
+  "None reported" with last_detec n/a are NOT detected. These are position-only charting of the report.
+- Tier B (all controls): linked and DETECTED.
+- Tier A (circularity filter): Tier B whose surveying_, circumstan or general_co text matches
+  /CONFIRMED|IDENTIFIED|IDENTITY|BELL|NAME ON|BUILDER|DIVERS? (REPORT|CONFIRM|IDENT)|DIVED/ and does not match /POSSIBLY|PROBABLY|UNCONFIRMED|NOT CONFIRMED/.
+- Known bias, stated now: UKHO may have named some wrecks by their proximity to a reported position plotted as TRUE.
+  That favours "true" in Tier B. Tier A reduces this bias.
+
+6. Q1 PRIMARY TEST
+- Sample: Tier B controls with range >= 5 nm.
+- Statistic: the fraction f of controls with d_mag < d_true, tested with a two-sided exact binomial test against 0.5.
+- Decision:
+  * MAGNETIC HELPS if p < 0.01 and f > 0.5 in Tier B, and Tier A has f > 0.5 (Tier A need not be significant),
+    and the placebo gives f_anti <= 0.5.
+  * TRUE BETTER if p < 0.01 and f < 0.5 in Tier B, and Tier A has f < 0.5.
+  * Otherwise NO DETECTABLE EFFECT.
+- Secondary (reported, no decision rests on them): all ranges; Tier A alone; median d_true, d_mag, d_anti with bootstrap 95% CIs (2,000 resamples, seed 1212);
+  Wilcoxon signed-rank test; split by year (1914-16, 1917, 1918) and by range (<5, 5-20, >20 nm); statistical-miles sensitivity check; gufm1 sensitivity check.
+- Mixture: each report is magnetic with probability pi, otherwise true. The 2D error around the predicted point is a mixture of two isotropic Gaussians
+  (core and tail), each with sigma = s0 + s1*range. Fit by maximum likelihood on Tier B (all ranges). pi is reported with a 95% bootstrap CI.
+
+7. Q2 BLIND RECOVERY
+- Pool: every DETECTED UKHO wreck in the region (named and unnamed), names hidden.
+- For each Tier B control, all pool wrecks are ranked by distance from the predicted point.
+  Reported: hit@1, hit@3, and within 5 nm (the true wreck counts as a hit at these thresholds) for TRUE, MAG and ANTI, each with an exact McNemar test (MAG vs TRUE).
+
+8. Q3 CANDIDATES
+- Losses: HMSO entries from step 2 whose landmark resolves, that are in scope, and that link to no DETECTED UKHO wreck.
+  An entry that links only to a UKHO "Reported Sinking" record is included, because that is a loss nobody has found.
+- Wrecks: UKHO DETECTED wrecks with name 'n/a', in scope. A pair (i, j) is impossible if the wreck's original_d year is
+  earlier than the loss year.
+- Predicted point: whichever reading the Q1 decision picks (MAG, TRUE, or for NO DETECTABLE EFFECT the fitted pi mixture of both points).
+- Position likelihood L_pos(i,j) uses the error model fitted in step 6. It is fitted only on control split A: Tier B,
+  randomly halved with seed 1212.
+- Size factor: used only when the wreck has a sonar_leng. Ship length is estimated as L = a*grt^b, fitted on named DETECTED UKHO wrecks that have
+  both values (log-log OLS). The factor is the lognormal density of sonar_leng / L, with sigma taken from that fit's residuals. Otherwise the factor is 1.
+- Depth and other attributes are not used.
+- Assignment: matrix K_ij = L_pos * L_size, with a slack row and slack column of constant weight eta. Rows and columns are normalised by Sinkhorn
+  (200 iterations). raw p_ij = the normalised K_ij. eta is chosen on split A to maximise the log-probability of the true pairings.
+- Calibration (the "honest probability"):
+  * Re-run the whole procedure with split-B controls added: their losses join the loss list, their wrecks join the unnamed pool, names hidden.
+  * Bin raw p into [0,.1), [.1,.3), [.3,.5), [.5,.7), [.7,1]. In each bin, measure the fraction of split-B control pairs that are correct.
+  * Report each candidate's calibrated p = that fraction in its bin, with a Wilson 95% CI.
+- Output thresholds: list candidates with calibrated p >= 0.30. Label "probable archival candidate" when p >= 0.60, "possible" below that.
+  Never write "identified".
+
+9. SENSITIVITY / PUBLICATION RULES
+- Only UKHO wreck_id and positions already public in the OGL layer are used. Candidate tables give the wreck_id and the position rounded to 0.1 deg.
+- A candidate in a Historic England protected or designated site, or one that is a probable war grave (loss with lives lost), is flagged
+  "war grave: do not disturb". No dive or access information is given.
+- The archives and transcribers are credited: UKHO, EMODnet, HMSO 1919, naval-history.net (Don Kindell et al.), GeoNames, IGRF/IAGA.
+
+10. WHAT COUNTS AS FAILURE
+- If Tier B has fewer than 40 controls with range >= 5 nm, Q1 is reported as UNDERPOWERED, with no decision.
+- If calibration bins hold fewer than 10 split-B pairs, the probability is reported as "uncalibrated", and no candidate is labelled "probable".

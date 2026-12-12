@@ -1,0 +1,34 @@
+{
+ "all": {
+  "n": 209,
+  "mean_D": -16.37085010677398,
+  "best_offset_median": -15.0,
+  "best_offset_logmean": -16.0,
+  "median_at_0": 4.142295306298647,
+  "median_at_best": 2.932779942189238
+ },
+ "1914-16": {
+  "n": 54,
+  "mean_D": -16.1115793995351,
+  "best_offset_median": 0.0,
+  "best_offset_logmean": 0.0,
+  "median_at_0": 2.7415998650331317,
+  "median_at_best": 2.7415998650331317
+ },
+ "1917": {
+  "n": 72,
+  "mean_D": -16.237992377261875,
+  "best_offset_median": -14.0,
+  "best_offset_logmean": -16.0,
+  "median_at_0": 4.5440526643667924,
+  "median_at_best": 2.1927217252331825
+ },
+ "1918": {
+  "n": 83,
+  "mean_D": -16.654782332265196,
+  "best_offset_median": -18.0,
+  "best_offset_logmean": -17.0,
+  "median_at_0": 4.284220562951898,
+  "median_at_best": 1.687391887993685
+ }
+}

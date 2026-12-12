@@ -1,0 +1,7 @@
+ppigrf
+numpy
+pandas
+pyproj
+scipy
+netCDF4
+matplotlib

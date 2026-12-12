@@ -1,0 +1,600 @@
+landmark,n,lat,lon,status,matched
+Bishop Rock,68,49.87287,-6.44568,OK,Bishop Rock [ISL]
+the Fastnet,53,51.38939,-9.60278,OK,Fastnet Rock [RK]
+Ushant,47,48.45938,-5.08615,OK,Île d'Ouessant [ISL]
+Malta,46,,,FOREIGN,
+the Lizard,46,49.96875,-5.20533,OK,Lizard [PPL]
+Fastnet,44,51.38939,-9.60278,OK,Fastnet Rock [RK]
+Start Point,40,,,AMBIGUOUS,Start Point
+Flamborough Head,31,54.11709,-0.07698,OK,Flamborough Head [CAPE]
+Alexandria,31,,,FOREIGN,
+Tory Island,30,55.26444,-8.22111,OK,Tory Island [ISL]
+Beachy Head,24,50.73568,0.24148,OK,Beachy Head [CAPE]
+Trevose Head,23,50.54961,-5.03665,OK,Trevose Head [PT]
+Owers LV,23,,,UNRESOLVED,
+Portland Bill,20,50.51316,-2.45655,OK,Portland Bill [PT]
+Cape Spartel,17,,,UNRESOLVED,
+Scarborough,16,54.27966,-0.40443,OK,Scarborough [PPL]
+Shipwash LV,16,51.95,1.61667,OK,Shipwash [SHOL]
+Algiers,16,,,FOREIGN,
+Bardsey Island,16,52.76019,-4.78987,OK,Bardsey Island [ISL]
+Royal Sovereign LV,15,50.73698,0.43095,OK,Royal Sovereign Lighthouse [LTHSE]
+Wolf Rock,15,,,AMBIGUOUS,Wolf Rock
+Eagle Island,14,54.28298,-10.09059,OK,Eagle Island [ISL]
+Whitby,14,,,FOREIGN,
+St Catherines,14,,,AMBIGUOUS,Saint Catherines
+Cape Bon,13,,,UNRESOLVED,
+Cape Matapan,13,,,UNRESOLVED,
+Pantellaria,13,,,UNRESOLVED,
+Berry Head,13,50.39932,-3.48241,OK,Berry Head [CAPE]
+the Smalls,12,51.72067,-5.66927,OK,The Smalls [ISLS]
+Coningbeg LV,11,52.06694,-6.635,OK,Coningbeg Rock [RK]
+Cape Barfleur,11,,,UNRESOLVED,
+Port Said,11,,,FOREIGN,
+S Cheek,11,54.40778,-0.49139,OK,South Cheek [PT]
+Galley Head,10,51.52943,-8.95178,OK,Galley Head [CAPE]
+Sunk LV,10,,,AMBIGUOUS,Sunk Island
+Southwold,10,52.32721,1.68017,OK,Southwold [PPL]
+Les Hanois,10,49.43333,-2.7,OK,Les Hanois [RK]
+Anvil Point,10,50.59118,-1.95975,OK,Anvil Point [PT]
+Scilly Isles,9,,,INLAND,
+Smalls,9,51.72067,-5.66927,OK,The Smalls [ISLS]
+S Arklow LV,9,,,UNRESOLVED,
+Gavdo Is,9,,,UNRESOLVED,
+C Martello,9,,,UNRESOLVED,
+Mine Head,9,,,AMBIGUOUS,cross-tier: Mine Head[CAPE]; Minehead[PPL]
+Tuskar Rock,9,52.20302,-6.20697,OK,Tuskar Rock [RK]
+Muckle Flugga,9,60.85387,-0.88713,OK,Muckle Flugga [ISL]
+Cape Antifer,8,,,UNRESOLVED,
+Lizard,8,49.96875,-5.20533,OK,Lizard [PPL]
+Lowestoft,8,52.47523,1.75167,OK,Lowestoft [PPL]
+Belle Ile,8,,,AMBIGUOUS,Belle-Île
+C Matapan,8,,,UNRESOLVED,
+Marsa Susa,8,,,UNRESOLVED,
+Hook Point,8,,,AMBIGUOUS,Hook Head; Hook Point
+Dungeness,7,50.91185,0.97587,OK,Dungeness [CAPE]
+Lundy Island,7,51.17606,-4.66932,OK,Lundy [ISL]
+St Catherine's Point,7,50.57502,-1.29497,OK,Saint Catherine’s Point [PT]
+Old Head of Kinsale,7,51.60395,-8.53467,OK,Old Head of Kinsale [CAPE]
+Planier Island,7,,,UNRESOLVED,
+Cape Tenez,7,,,UNRESOLVED,
+the Skelligs,7,51.77666,-10.52597,OK,Skellig Islands [RKS]
+the Eddystone,7,50.18382,-4.26789,OK,Eddystone Rocks [RKS]
+Gibraltar,7,,,AMBIGUOUS,cross-tier: Gibraltar[ISLET]; Gibraltar[PPLL]; Gibraltar[PPL]
+St Ann's Head,6,,,AMBIGUOUS,Saint Ann’s Head; Santon Head
+the Skerries,6,,,AMBIGUOUS,Out Skerries; The Skerries
+Strumble Head,6,52.02916,-5.07079,OK,Strumble Head [CAPE]
+Hartland Point,6,51.02214,-4.52601,OK,Hartland Point [PT]
+N Arklow LV,6,,,UNRESOLVED,
+C Barfleur,6,,,UNRESOLVED,
+Cape de Gata,6,,,UNRESOLVED,
+Prawle Point,6,50.20162,-3.7225,OK,Prawle Point [PT]
+Seaham Harbour,6,54.83903,-1.34575,OK,Seaham [PPL]
+Pendeen Lighthouse,6,50.16593,-5.67296,OK,Pendeen Point [PT]
+Cape Palos,6,,,UNRESOLVED,
+Havre,5,49.49346,0.10785,OK,Le Havre [PPLA3]
+Calf of Man,5,54.0532,-4.81447,OK,Calf of Man [ISL]
+Coquet Island,5,55.33497,-1.53877,OK,Coquet Island [ISL]
+Butt of Lewis,5,58.51578,-6.26083,OK,Butt of Lewis [CAPE]
+Fair Isle,5,59.5324,-1.63001,OK,Fair Isle [ISL]
+Tuskar,5,52.20302,-6.20697,OK,Tuskar Rock [RK]
+Cape Wrath,5,58.62606,-4.99846,OK,Cape Wrath [CAPE]
+Malin Head,5,55.38404,-7.37174,OK,Malin Head [HDLD]
+Cape Serrat,5,,,UNRESOLVED,
+Shershel,5,,,UNRESOLVED,
+Port Mahon,5,,,INLAND,
+Cape Carbon,5,,,UNRESOLVED,
+Alderney,5,49.71582,-2.19816,OK,Alderney [ISL]
+North Cape,5,,,UNRESOLVED,
+Cape Ortegal,5,,,UNRESOLVED,
+Marittimo,5,,,UNRESOLVED,
+Hartlepool,5,54.68554,-1.21028,OK,Hartlepool [PPLA2]
+Cape Sigli,5,,,UNRESOLVED,
+Newhaven,5,,,AMBIGUOUS,Newhaven
+Daunts Rock,5,,,UNRESOLVED,
+Mull of Galloway,5,54.63478,-4.85468,OK,Mull of Galloway [CAPE]
+Linosa,5,,,INLAND,
+Cape de Creus,5,,,UNRESOLVED,
+Sunderland,5,,,AMBIGUOUS,Sunderland
+Black Head,5,,,AMBIGUOUS,Black Head; Canduff
+Liverpool Bar LV,4,,,UNRESOLVED,
+Longstone,4,,,AMBIGUOUS,Long Stone; Longstone
+Rattray Head,4,57.60829,-1.82094,OK,Rattray Head [CAPE]
+Orfordness,4,52.08491,1.57739,OK,Orford Ness [CAPE]
+Kentish Knock,4,51.65,1.61667,OK,Kentish Knock [SHOL]
+Dieppe,4,49.9216,1.07772,OK,Dieppe [PPLA3]
+Oran,4,,,FOREIGN,
+Dragonera Island,4,,,UNRESOLVED,
+Gozo,4,,,UNRESOLVED,
+Cape St Vincent,4,,,UNRESOLVED,
+Ben Ghazi,4,,,UNRESOLVED,
+S Stack,4,53.30695,-4.69899,OK,South Stack [ISL]
+Cani Rocks,4,,,UNRESOLVED,
+N Cheek,4,54.44528,-0.525,OK,North Cheek [PT]
+Skulmartin LV,4,54.53833,-5.4529,OK,Skullmartin [RK]
+Girdleness,4,57.13893,-2.04547,OK,Girdle Ness [CAPE]
+C Wrath,4,58.62606,-4.99846,OK,Cape Wrath [CAPE]
+MineHead,4,,,AMBIGUOUS,cross-tier: Mine Head[CAPE]; Minehead[PPL]
+Inishtrahull,4,55.43198,-7.23484,OK,Inishtrahull [ISL]
+Filey Brig,4,,,UNRESOLVED,
+Sept Iles,4,48.89721,-3.47311,OK,Les Sept Îles [ISLS]
+South Stack,4,53.30695,-4.69899,OK,South Stack [ISL]
+Cape Villano,4,,,UNRESOLVED,
+Rockabill,4,53.59782,-6.00425,OK,Rockabill [ISL]
+Dodman Point,4,50.21931,-4.79873,OK,Dodman Point [PT]
+Lynas Point,4,,,UNRESOLVED,
+Brighton LV,4,,,UNRESOLVED,
+Godrevy LH,4,50.23333,-5.4,OK,Godrevy Point [PT]
+Cape Ivi,4,,,UNRESOLVED,
+Kish LV,4,53.25,-5.91667,OK,Kish Bank [BNK]
+Pendeen LH,4,50.16593,-5.67296,OK,Pendeen Point [PT]
+Codling LV,4,53.11667,-5.85,OK,Codling Bank [BNK]
+Spurn Point,3,53.57125,0.10751,OK,Spurn Head [CAPE]
+Tyne,3,,,INLAND,
+N Hinder LV,3,,,UNRESOLVED,
+Scilly Is,3,,,INLAND,
+Kentish Knock LV,3,51.65,1.61667,OK,Kentish Knock [SHOL]
+Sunk Head Buoy,3,,,UNRESOLVED,
+C Sidero,3,,,UNRESOLVED,
+Folkestone Pier,3,,,UNRESOLVED,
+Tongue LV,3,51.4722,1.24056,OK,The Tongue [SHOL]
+Folkestone Gate,3,,,UNRESOLVED,
+Aldeburgh,3,52.15492,1.60215,OK,Aldeburgh [PPL]
+N Foreland,3,51.37755,1.44959,OK,North Foreland [CAPE]
+Cape Corbelin,3,,,UNRESOLVED,
+Jidjelli,3,,,UNRESOLVED,
+Fecamp,3,49.75787,0.37457,OK,Fécamp [PPL]
+Barcelona,3,,,FOREIGN,
+Nantucket LV,3,,,UNRESOLVED,
+Cape Trafalgar,3,,,UNRESOLVED,
+St Ives,3,50.20861,-5.4875,OK,St Ives [PPL]
+Eddystone,3,50.18382,-4.26789,OK,Eddystone Rocks [RKS]
+Ile de Bas,3,,,UNRESOLVED,
+Skokham Island,3,,,UNRESOLVED,
+Scilly Islands,3,,,INLAND,
+C Bougaroni,3,,,UNRESOLVED,
+Penmarch,3,47.81183,-4.3383,OK,Penmarch [PPL]
+Cherbourg,3,49.63984,-1.61636,OK,Cherbourg [PPLA3]
+Boulogne,3,50.72485,1.61373,OK,Boulogne-sur-Mer [PPLA3]
+Nab LV,3,50.66797,-0.95255,OK,The Nab [RK]
+Tearaght Island,3,52.07584,-10.65616,OK,Tearaght Island [ISL]
+St Catherine's,3,,,AMBIGUOUS,Saint Catherines
+Bombay,3,,,UNRESOLVED,
+Ile de Vierge,3,,,UNRESOLVED,
+Dellimara Point,3,,,UNRESOLVED,
+the Maidens,3,,,AMBIGUOUS,cross-tier: Maidens[PPL]; The Maidens[RKS]
+Wandelaar LV,2,51.38333,3.05,OK,Wandelaar [SHOL]
+Cape la Hève,2,,,UNRESOLVED,
+Filey,2,54.21,-0.28917,OK,Filey [PPL]
+Maas LV,2,,,UNRESOLVED,
+St Mary's,2,,,AMBIGUOUS,cross-tier: Ramsey Saint Marys[PPL]; Saint Mary's[PPL]; Saint Mary’s[ISL]; St Mary's[PPLL]; St Mary's[PPLX]; St Mary's[PPL]; St. Mar
+Smalls LH,2,51.72067,-5.66927,OK,The Smalls [ISLS]
+St Abb's Head,2,55.91754,-2.13762,OK,Saint Abbs Head [CAPE]
+Elbow Buoy,2,,,INLAND,
+Tod Head,2,56.88283,-2.21429,OK,Tod Head [HDLD]
+Capel Island,2,51.88194,-7.85472,OK,Capel Island [ISL]
+Wick,2,,,AMBIGUOUS,Wick
+Aldborough Napes Buoy,2,,,UNRESOLVED,
+Wolf,2,,,INLAND,
+Longsand LV,2,,,AMBIGUOUS,Long Sand
+St Kilda,2,57.81601,-8.58448,OK,Saint Kilda [ISL]
+C Bengut,2,,,UNRESOLVED,
+Cap de Fer,2,,,UNRESOLVED,
+Galita Is,2,,,UNRESOLVED,
+Spurn LV,2,53.57125,0.10751,OK,Spurn Head [CAPE]
+Dover Pier,2,,,UNRESOLVED,
+Skerryvore,2,56.32184,-7.11633,OK,Skerryvore [RK]
+Corton LV,2,52.58333,1.78333,OK,Corton Sand [SHOL]
+Valencia,2,,,FOREIGN,
+May Island,2,56.18607,-2.55685,OK,Isle of May [ISL]
+Marittimo Island,2,,,UNRESOLVED,
+Marseilles,2,,,INLAND,
+Dragonera Is,2,,,UNRESOLVED,
+the Nab,2,50.66797,-0.95255,OK,The Nab [RK]
+Whistle Buoy,2,,,UNRESOLVED,
+Skyro,2,,,UNRESOLVED,
+Vardo,2,,,UNRESOLVED,
+Varne LV,2,50.96667,1.31667,OK,The Varne [SHOL]
+"Hellis""o LH",2,,,UNRESOLVED,
+Chicken Rock,2,,,AMBIGUOUS,Chicken Rock
+St Ann’s Head,2,,,AMBIGUOUS,Saint Ann’s Head; Santon Head
+C Spartel,2,,,UNRESOLVED,
+Dassen Island,2,,,UNRESOLVED,
+Gurnard Head,2,50.2,-5.6,OK,Gurnards Head [CAPE]
+S Bishop,2,51.85278,-5.41361,OK,South Bishop [LTHSE]
+Colombo,2,,,FOREIGN,
+Roches Douvres,2,,,AMBIGUOUS,cross-tier: Plateau des Roches-Douvres[RF]; Roches-Douvres[PPLX]
+Cape Gris Nez,2,,,UNRESOLVED,
+Ram Head,2,51.937219999999996,-7.705835,OK,Ram Head [CAPE]
+Noss Head,2,,,AMBIGUOUS,Noss Head
+Kinsale Head,2,51.60395,-8.53467,OK,Old Head of Kinsale [CAPE]
+the Owers LV,2,,,UNRESOLVED,
+Tabarca Island,2,,,UNRESOLVED,
+C Grisnez,2,,,UNRESOLVED,
+Calais,2,,,AMBIGUOUS,Calais
+C Sigli,2,,,UNRESOLVED,
+the Bishop Rock,2,49.87287,-6.44568,OK,Bishop Rock [ISL]
+Ile du Pilier,2,47.04089,-2.35739,OK,Île du Pilier [ISL]
+C Carbonara,2,,,UNRESOLVED,
+Armen Rock,2,,,UNRESOLVED,
+C Teriberski,2,,,UNRESOLVED,
+C Spartivento,2,,,UNRESOLVED,
+Out Skerries,2,60.42207,-0.75368,OK,Out Skerries [ISLS]
+Hastings,2,50.85568,0.58009,OK,Hastings [PPL]
+Bayonne,2,,,FOREIGN,
+the Butt of Lewis,2,58.51578,-6.26083,OK,Butt of Lewis [CAPE]
+Cape Spartivento,2,,,UNRESOLVED,
+Godrevy Lighthouse,2,50.23333,-5.4,OK,Godrevy Point [PT]
+Barra Head,2,56.78544,-7.63747,OK,Barra Head [ISL]
+Cape Finisterre,2,,,UNRESOLVED,
+St Valery (en Caux),2,49.86667,0.73333,OK,Saint-Valery-en-Caux [PPL]
+Cape Greco,2,,,UNRESOLVED,
+Bull Point,2,,,AMBIGUOUS,Bull Point
+the Kish LV,2,53.25,-5.91667,OK,Kish Bank [BNK]
+Suda Bay,2,,,UNRESOLVED,
+Kildin Island,2,,,UNRESOLVED,
+the Runnelstone,2,50.02271,-5.67317,OK,Runnel Stone [RK]
+Start Pt,2,,,AMBIGUOUS,Start Point
+Cape Peloro,2,,,UNRESOLVED,
+St Anthony Point,2,50.13333,-5.0,OK,Saint Anthony Head [CAPE]
+Skyros LH,2,,,UNRESOLVED,
+Dartmouth,2,,,FOREIGN,
+Rathlin Island LH,2,55.29989,-6.21225,OK,Rathlin Island [ISL]
+Peterhead,2,57.50517,-1.78435,OK,Peterhead [PPL]
+Beer Head,2,50.68333,-3.1,OK,Beer Head [CAPE]
+Skerries,2,,,AMBIGUOUS,Out Skerries; The Skerries
+Lyme Regis,2,50.72654,-2.93477,OK,Lyme Regis [PPL]
+Corsewall Point,2,55.00755,-5.16027,OK,Corsewall Point [PT]
+Cape Passero,2,,,UNRESOLVED,
+Cape Colonne,2,,,UNRESOLVED,
+Osterems Port Buoy,1,,,UNRESOLVED,
+Newarp LV,1,52.76637,1.87445,OK,Newarp Banks [SHOL]
+Skudesnaes,1,,,UNRESOLVED,
+West Gabbard LV,1,,,UNRESOLVED,
+Morecambe Lt,1,,,UNRESOLVED,
+Havre LV,1,,,UNRESOLVED,
+Point Lynas,1,53.41757,-4.2898,OK,Point Lynas [PT]
+Ilfracombe,1,51.2093,-4.11344,OK,Ilfracombe [PPL]
+Longships,1,50.06589,-5.74413,OK,Longships [RKS]
+South Rock,1,,,AMBIGUOUS,South Rock
+Blaskets,1,,,UNRESOLVED,
+Barrel LV,1,,,AMBIGUOUS,Barrel Rock; Barrel Rocks
+Duncansby Head,1,58.64398,-3.02469,OK,Duncansby Head [CAPE]
+Bishop and Clerks,1,,,UNRESOLVED,
+Bell Rock,1,56.43377,-2.38699,OK,Bell Rock [RK]
+Aldebergh,1,,,UNRESOLVED,
+Ballycottin Light,1,,,UNRESOLVED,
+Flugga LH,1,,,UNRESOLVED,
+Bishop,1,49.87287,-6.44568,OK,Bishop Rock [ISL]
+Kinnaird Head,1,57.69866,-2.0044,OK,Kinnaird Head [CAPE]
+Orloff LH,1,,,UNRESOLVED,
+St Abb's Hd,1,55.91754,-2.13762,OK,Saint Abbs Head [CAPE]
+Nush Terragh,1,,,UNRESOLVED,
+Troupe Hd,1,,,UNRESOLVED,
+Lofoten Islands,1,,,UNRESOLVED,
+Kandeliusa,1,,,UNRESOLVED,
+Kinnaird Hd,1,57.69866,-2.0044,OK,Kinnaird Head [CAPE]
+Bardsay Id,1,,,UNRESOLVED,
+Bardsey Id,1,,,UNRESOLVED,
+Old Hd Of Kinsale,1,51.60395,-8.53467,OK,Old Head of Kinsale [CAPE]
+Old Hd of Kinsale,1,51.60395,-8.53467,OK,Old Head of Kinsale [CAPE]
+C Finisterre,1,,,UNRESOLVED,
+Chassiron,1,,,UNRESOLVED,
+Folkestone,1,51.08169,1.16734,OK,Folkestone [PPL]
+Cartagena,1,,,FOREIGN,
+S Longsand Buoy,1,,,UNRESOLVED,
+Odessa,1,,,FOREIGN,
+Cerigotto Island,1,,,UNRESOLVED,
+Cerigo Is,1,,,UNRESOLVED,
+Ovo Is,1,,,UNRESOLVED,
+Gavdo L,1,,,UNRESOLVED,
+Salonica Bay,1,,,UNRESOLVED,
+Ceuta,1,,,FOREIGN,
+Cerigotto Is,1,,,UNRESOLVED,
+Gozo Is,1,,,UNRESOLVED,
+Zembra Is,1,,,UNRESOLVED,
+Boulogne Pier,1,,,UNRESOLVED,
+CGrisnez,1,,,UNRESOLVED,
+Lundy Is,1,51.17606,-4.66932,OK,Lundy [ISL]
+Needles,1,,,AMBIGUOUS,cross-tier: The Needles[RKS]; The Needles[SHOL]
+Admiralty Pier,1,,,UNRESOLVED,
+Aldborough Napes,1,,,UNRESOLVED,
+Straithie Point,1,,,UNRESOLVED,
+Porquerolles Is,1,,,UNRESOLVED,
+Cross Sand LV,1,,,UNRESOLVED,
+Gozo Island,1,,,UNRESOLVED,
+Cap de Garde,1,,,UNRESOLVED,
+Seaham Harhour,1,,,UNRESOLVED,
+Inner Gabbard Buoy,1,,,UNRESOLVED,
+lle D'Yeu,1,,,UNRESOLVED,
+Shipwash,1,51.95,1.61667,OK,Shipwash [SHOL]
+Gorgona Island,1,,,UNRESOLVED,
+Genoa,1,,,FOREIGN,
+Cape Falcone,1,,,UNRESOLVED,
+Cape Sidero,1,,,UNRESOLVED,
+Canae Rocks,1,,,UNRESOLVED,
+Bougaroni Point,1,,,UNRESOLVED,
+Meda Island,1,,,UNRESOLVED,
+North Aldborough Napes Buoy,1,,,UNRESOLVED,
+Cape Bengut,1,,,UNRESOLVED,
+Caldy Island,1,51.63583,-4.68861,OK,Caldey Island [ISL]
+Philippeville,1,,,INLAND,
+Rosse Spit Buoy,1,,,UNRESOLVED,
+Pontusval,1,,,UNRESOLVED,
+Cape Rizzuto,1,,,UNRESOLVED,
+SE point of Formentera,1,,,UNRESOLVED,
+Cap la Hague,1,,,UNRESOLVED,
+Teriberski LH,1,,,UNRESOLVED,
+Cromer,1,52.93123,1.29892,OK,Cromer [PPL]
+Noop Head,1,,,UNRESOLVED,
+Cape Bougaroni,1,,,UNRESOLVED,
+Isle of Wight,1,,,INLAND,
+Hanois,1,,,UNRESOLVED,
+Cape la Hague,1,,,UNRESOLVED,
+Colbart LV,1,50.88333,1.3,OK,Le Colbart [SHOL]
+Boulogne LV,1,,,UNRESOLVED,
+Littlehampton,1,50.81137,-0.54078,OK,Littlehampton [PPL]
+Linosa Island,1,,,UNRESOLVED,
+Guernsey,1,49.45853,-2.5787,OK,Guernsey [ISL]
+Dellamara Point,1,,,UNRESOLVED,
+Cape Sines,1,,,UNRESOLVED,
+Cherbourg Breakwater,1,,,UNRESOLVED,
+St Catherines Point,1,50.57502,-1.29497,OK,Saint Catherine’s Point [PT]
+lle d’Yeu,1,,,UNRESOLVED,
+Casquets,1,49.72226,-2.37515,OK,Casquets [ISLS]
+C Villano,1,,,UNRESOLVED,
+Estaca Point,1,,,UNRESOLVED,
+Ile de Sein LH,1,48.03716,-4.85348,OK,Île de Sein [ISL]
+Ile de Re,1,,,UNRESOLVED,
+Sept lles,1,,,UNRESOLVED,
+Dunkirk,1,,,AMBIGUOUS,cross-tier: Dunkirk[ISLET]; Dunkirk[PPLA3]; Dunkirk[PPL]
+St Ives Head,1,50.21667,-5.48333,OK,The Island [CAPE]
+S Gare LH,1,,,UNRESOLVED,
+Cabrera Island,1,,,UNRESOLVED,
+River Gironde,1,,,UNRESOLVED,
+Ile d'Oleron,1,,,UNRESOLVED,
+Newhaven Breakwater,1,50.77588,0.05844,OK,Newhaven Breakwater Lighthouse [LTHSE]
+Cayeux-sur-Somme,1,,,UNRESOLVED,
+C Carbon,1,,,UNRESOLVED,
+Point Shershel,1,,,UNRESOLVED,
+Belle lle,1,,,UNRESOLVED,
+C Falcone,1,,,UNRESOLVED,
+Tearagh Is,1,,,UNRESOLVED,
+C Antifer,1,,,UNRESOLVED,
+Tearagh Island,1,,,UNRESOLVED,
+Roche Point,1,51.79303,-8.25617,OK,Roches Point [PT]
+Malaga,1,,,FOREIGN,
+Portland,1,,,AMBIGUOUS,cross-tier: Portland Bill[PT]; Portland[PPLX]; Portland[PPL]
+St Catherine's Pt,1,50.57502,-1.29497,OK,Saint Catherine’s Point [PT]
+the Blaskets,1,,,UNRESOLVED,
+Seven Heads,1,,,AMBIGUOUS,Seven Heads
+Groix Island,1,,,UNRESOLVED,
+Broadstairs Landing,1,,,UNRESOLVED,
+Barrels LV,1,51.71667,-5.55,OK,Barrels [RF]
+Broad Haven,1,,,AMBIGUOUS,Broad Haven; Broadhaven
+Cayeux,1,50.182,1.494,OK,Cayeux-sur-Mer [PPL]
+Catania,1,,,FOREIGN,
+Port Anzio,1,,,UNRESOLVED,
+Civita Vecchia,1,,,UNRESOLVED,
+C Rosello,1,,,UNRESOLVED,
+Ustica,1,,,UNRESOLVED,
+Damietta Lt,1,,,FOREIGN,
+Roker Point,1,,,UNRESOLVED,
+N Rona,1,59.12195,-5.82368,OK,Rona [ISL]
+C Sperone,1,,,UNRESOLVED,
+C Pula,1,,,UNRESOLVED,
+the Maas LV,1,,,UNRESOLVED,
+Garrucha,1,,,UNRESOLVED,
+Cerigotto,1,,,UNRESOLVED,
+Ronaldshay,1,,,UNRESOLVED,
+Tyne Pier,1,,,UNRESOLVED,
+Milo,1,,,INLAND,
+St Anns Head,1,,,AMBIGUOUS,Saint Ann’s Head; Santon Head
+Dean LV,1,,,UNRESOLVED,
+C Shershel,1,,,UNRESOLVED,
+S Holm Buoy,1,,,UNRESOLVED,
+Souter Point,1,54.964545,-1.35965,OK,Souter Point [PT]
+Fratelli Rocks,1,,,UNRESOLVED,
+St Abbs Head,1,55.91754,-2.13762,OK,Saint Abbs Head [CAPE]
+St Mathieu Point,1,,,UNRESOLVED,
+Chassiron Light,1,,,UNRESOLVED,
+C Antibes,1,,,UNRESOLVED,
+Sapienza Island,1,,,UNRESOLVED,
+Creac'h Point,1,48.45955,-5.13353,OK,Pointe de Creach [PT]
+N Tyne Pier,1,,,UNRESOLVED,
+Portpatrick,1,54.84143,-5.11705,OK,Portpatrick [PPL]
+the Mull of Galloway,1,54.63478,-4.85468,OK,Mull of Galloway [CAPE]
+W entrance,1,,,INLAND,
+Red Head,1,,,AMBIGUOUS,Red Head
+Caen Hr,1,,,UNRESOLVED,
+Cape Vado,1,,,UNRESOLVED,
+the Tuskar LV,1,52.20302,-6.20697,OK,Tuskar Rock [RK]
+Cape Rosa,1,,,UNRESOLVED,
+Ballycottin,1,51.83333,-8.01611,OK,Ballycotton [PPL]
+Roker Pier,1,,,UNRESOLVED,
+Port en Bessin,1,49.345475,-0.75573,OK,Port-en-Bessin-Huppain [PPL]
+Monte Cristo,1,,,UNRESOLVED,
+the Skellings,1,,,UNRESOLVED,
+Teignmouth,1,50.54581,-3.49671,OK,Teignmouth [PPL]
+Cape Oropesa,1,,,UNRESOLVED,
+Utvaer Island,1,,,UNRESOLVED,
+Cape San Antonio,1,,,UNRESOLVED,
+the Needles,1,,,AMBIGUOUS,cross-tier: The Needles[RKS]; The Needles[SHOL]
+North Hinder LV,1,,,UNRESOLVED,
+Dunnose Head,1,50.60091,-1.17993,OK,Dunnose [CAPE]
+the Start,1,50.29356,-3.67171,OK,Start [PPL]
+St Martin Point,1,49.42139,-2.52806,OK,Saint Martin’s Point [PT]
+Pendeen Cove,1,,,UNRESOLVED,
+Cape Cervera,1,,,UNRESOLVED,
+Beachy Read,1,,,UNRESOLVED,
+Syracuse,1,,,FOREIGN,
+the Flannan Isles,1,58.28369,-7.61061,OK,Flannan Isles [ISLS]
+Inistrahull,1,,,UNRESOLVED,
+Policastro,1,,,UNRESOLVED,
+Bona,1,,,INLAND,
+the Nab LV,1,50.66797,-0.95255,OK,The Nab [RK]
+Faeroe Islands,1,,,UNRESOLVED,
+Cape Falcon,1,,,UNRESOLVED,
+Tromso,1,,,FOREIGN,
+Toulon,1,,,FOREIGN,
+Cape La Heve,1,,,UNRESOLVED,
+Planier LH,1,,,UNRESOLVED,
+the Scillies,1,,,UNRESOLVED,
+Planier L Ho,1,,,UNRESOLVED,
+the Shipwash LV,1,51.95,1.61667,OK,Shipwash [SHOL]
+Cove Bay,1,,,INLAND,
+Serpho Pulo,1,,,UNRESOLVED,
+Ballycottin L Ho,1,,,UNRESOLVED,
+Innistrahul L Ho,1,,,UNRESOLVED,
+the Scilly Isles,1,,,INLAND,
+Tarragona,1,,,FOREIGN,
+Cape Sicie,1,,,UNRESOLVED,
+Esha Ness,1,60.48717,-1.6326,OK,Esha Ness [CAPE]
+Gabo Island,1,,,UNRESOLVED,
+Tearaght Is,1,52.07584,-10.65616,OK,Tearaght Island [ISL]
+Bull Rock,1,51.51556,-9.5375,OK,Bull Rock [RK]
+Fair Island,1,,,UNRESOLVED,
+Les Sables d'Olonne,1,,,FOREIGN,
+Cap Papas,1,,,UNRESOLVED,
+Sta Maria,1,,,UNRESOLVED,
+Auskerry,1,59.03216,-2.56977,OK,Auskerry [ISL]
+Withernsea L Ho,1,,,UNRESOLVED,
+Porquerolles Island,1,,,UNRESOLVED,
+Coquet Inland,1,,,UNRESOLVED,
+Ile d'Yeu,1,,,UNRESOLVED,
+Porquerolles Light house,1,,,UNRESOLVED,
+Skelligs,1,51.77666,-10.52597,OK,Skellig Islands [RKS]
+Peemarch,1,,,UNRESOLVED,
+Cape Town,1,,,FOREIGN,
+Le Four Lighthouse,1,,,AMBIGUOUS,Le Four
+Tory island,1,55.26444,-8.22111,OK,Tory Island [ISL]
+Island of Canna,1,,,UNRESOLVED,
+Store Dimon,1,,,UNRESOLVED,
+Ushant NW Lighthouse,1,,,UNRESOLVED,
+Aran Island,1,54.99155,-8.5253,OK,Aran Island [ISL]
+Cape Tedles,1,,,UNRESOLVED,
+Ushinish Lighthouse,1,57.2984,-7.19283,OK,Ushenish Lighthouse (historical) [LTHSE]
+Crackington Haven,1,50.74159,-4.63385,OK,Crackington Haven [PPLL]
+Lille Dimon Island Faroe,1,,,UNRESOLVED,
+Cape Salou,1,,,UNRESOLVED,
+the Manacles,1,50.05,-5.05,OK,The Manacles [RKS]
+Cape Vaticano,1,,,UNRESOLVED,
+Fowey,1,50.33634,-4.6386,OK,Fowey [PPL]
+Cape Camerat,1,,,UNRESOLVED,
+Cape Cornwall,1,50.13333,-5.7,OK,Cape Cornwall [CAPE]
+Cape Bear,1,,,UNRESOLVED,
+Skokham Id,1,,,UNRESOLVED,
+Ballycottin Id,1,,,UNRESOLVED,
+Drummore,1,54.69006,-4.89381,OK,Drummore [PPL]
+Ballyquintin Point,1,54.33294,-5.49986,OK,Ballyquintin Point [PT]
+Savona,1,,,FOREIGN,
+Cape St John,1,,,UNRESOLVED,
+Treport,1,,,UNRESOLVED,
+St Govan's Head,1,51.5975,-4.92528,OK,Saint Govan’s Head [CAPE]
+Cape Blanco,1,,,UNRESOLVED,
+Sem Island,1,,,UNRESOLVED,
+Cape Shershel,1,,,UNRESOLVED,
+Pilier Island,1,,,UNRESOLVED,
+Manacles Buoy,1,,,UNRESOLVED,
+Cape St Mary,1,,,UNRESOLVED,
+Antikithera Island,1,,,UNRESOLVED,
+Buchan Ness,1,57.46963,-1.77237,OK,Buchan Ness [PT]
+Antimilo,1,,,UNRESOLVED,
+Ile de Groix,1,47.63687,-3.46121,OK,Île de Groix [ISL]
+the Tuskar,1,52.20302,-6.20697,OK,Tuskar Rock [RK]
+Carnarvon Bay LV,1,,,UNRESOLVED,
+Whitby Rock buoy,1,,,UNRESOLVED,
+C de las Huertas,1,,,UNRESOLVED,
+Tory Is,1,55.26444,-8.22111,OK,Tory Island [ISL]
+Kirkabister LH,1,,,AMBIGUOUS,Kirkabister
+Los Hanois,1,,,UNRESOLVED,
+the Tyne,1,,,INLAND,
+Whi by,1,,,UNRESOLVED,
+Sleat Point,1,,,UNRESOLVED,
+Manacles,1,50.05,-5.05,OK,The Manacles [RKS]
+Canet Point,1,,,UNRESOLVED,
+Berry Hd,1,50.39932,-3.48241,OK,Berry Head [CAPE]
+South Rock LV,1,,,AMBIGUOUS,South Rock
+Cape Scalea,1,,,UNRESOLVED,
+Blackwater LV,1,,,INLAND,
+St John's Point,1,,,AMBIGUOUS,Saint Johns Point; Saint John’s Point
+Flamboro' Head,1,,,UNRESOLVED,
+Godrevy LV,1,50.23333,-5.4,OK,Godrevy Point [PT]
+Iles de Glenan,1,47.71667,-4.0,OK,Îles de Glénan [ISLS]
+lle de Sein,1,,,UNRESOLVED,
+Cape Mannu,1,,,UNRESOLVED,
+Cape Doro,1,,,UNRESOLVED,
+Cape La Hague,1,,,UNRESOLVED,
+Skinningrove,1,54.56908,-0.89869,OK,Skinningrove [PPL]
+Cape Gata,1,,,UNRESOLVED,
+Cape Ferrat,1,,,UNRESOLVED,
+lle de Vierge,1,,,UNRESOLVED,
+St Albans Head,1,50.5766,-2.0559,OK,Saint Alban’s Head [CAPE]
+Alex andria,1,,,INLAND,
+the Longships,1,50.06589,-5.74413,OK,Longships [RKS]
+Douglas,1,,,AMBIGUOUS,Douglas
+Liverpool,1,53.41058,-2.97794,OK,Liverpool [PPLA2]
+Mersey Bar LV,1,,,UNRESOLVED,
+Porquerolles,1,,,UNRESOLVED,
+Manacles buoy,1,,,UNRESOLVED,
+Cape Carthage,1,,,UNRESOLVED,
+South LH,1,,,INLAND,
+Cape Mastiko,1,,,UNRESOLVED,
+Crammock Head,1,,,UNRESOLVED,
+Copinsay,1,58.89773,-2.67654,OK,Copinsay [ISL]
+Isle of Man,1,,,INLAND,
+Peel,1,,,AMBIGUOUS,Peel
+Inistrahull LH,1,,,UNRESOLVED,
+C Serrat,1,,,UNRESOLVED,
+C St John,1,,,UNRESOLVED,
+Yafa,1,,,FOREIGN,
+Carnarvon LV,1,,,UNRESOLVED,
+Seaham,1,54.83903,-1.34575,OK,Seaham [PPL]
+entrance to River Tees,1,,,UNRESOLVED,
+C Drepano,1,,,UNRESOLVED,
+N Foreland Lt,1,51.37755,1.44959,OK,North Foreland [CAPE]
+Skudesnes,1,59.15,5.28333,OK,Skudenes [PT]
+Porquerolles Id,1,,,UNRESOLVED,
+Farn Islands,1,55.6357,-1.61336,OK,Farne Islands [ISLS]
+entrance to River Tyne,1,,,UNRESOLVED,
+Berwick Harbour,1,55.76667,-1.98333,OK,Berwick Harbour [HBR]
+Helvick Head,1,,,AMBIGUOUS,cross-tier: Helvick Head[CAPE]; Worms Head[ISL]
+Valetta,1,,,UNRESOLVED,
+Cape Verde,1,,,UNRESOLVED,
+Alboran Island,1,,,UNRESOLVED,
+Skegness,1,53.14362,0.3363,OK,Skegness [PPL]
+Pendeen,1,50.16593,-5.67296,OK,Pendeen Point [PT]
+Ventnor Pier,1,,,UNRESOLVED,
+Copeland Is Lt,1,54.67482,-5.52887,OK,Copeland Island [ISL]
+Sharpnose,1,,,UNRESOLVED,
+Dover Harbour,1,51.12604,1.32795,OK,Dover Port [PRT]
+Marsa Matruh,1,,,FOREIGN,
+Ballycottin Island,1,51.82601,-7.98486,OK,Ballycotton Island [ISL]
+Lampedusa,1,,,UNRESOLVED,
+St Agnes Head,1,50.31667,-5.23333,OK,Saint Agnes Head [CAPE]
+Cape Granitola,1,,,UNRESOLVED,
+the Longstone,1,,,AMBIGUOUS,Long Stone; Longstone
+Cape Caxine,1,,,UNRESOLVED,
+Hooper's Point,1,,,UNRESOLVED,
+Sydero,1,,,UNRESOLVED,
+Newquay,1,,,AMBIGUOUS,New Quay; Newquay
+Winterton,1,,,AMBIGUOUS,Winterton; Winterton-on-Sea
+Cape Roca,1,,,UNRESOLVED,
+Brier Island (NS),1,,,UNRESOLVED,
+Outer Gas Buoy,1,,,UNRESOLVED,
+Nantucket Island,1,,,UNRESOLVED,
+Wimble Shoal Buoy,1,,,UNRESOLVED,
+Mudros Bay,1,,,UNRESOLVED,
+Blyth,1,55.12708,-1.50856,OK,Blyth [PPLA3]
+Farn Island,1,55.61667,-1.65,OK,Farne Island [ISL]
+St Pierre,1,,,FOREIGN,
+Tintagell Head,1,50.66667,-4.75,OK,Tintagel Head [CAPE]
+Paphos,1,,,FOREIGN,
+Glenan Island,1,,,UNRESOLVED,
+Hope's Nose,1,50.46667,-3.48333,OK,Hopes Nose [CAPE]
+Loop Head,1,52.55965,-9.93854,OK,Loop Head [CAPE]
+Kassandra Point,1,,,UNRESOLVED,
+Corsewell Point,1,,,UNRESOLVED,
+Strangford Light Buoy,1,,,UNRESOLVED,
+Licata,1,,,FOREIGN,
+South Bishop,1,51.85278,-5.41361,OK,South Bishop [LTHSE]

@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+data_raw/geonames/
+data_raw/nh/
+data_raw/*.json
+data_raw/topo_27.1.nc
+data/ukho.csv
+data/losses.csv
+data/hmso_losses.csv
+results/candidates*.csv

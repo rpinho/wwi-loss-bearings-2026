@@ -1,0 +1,147 @@
+7a5f145 2026-12-12 08:27:09 -0500 FREEZE: method, correction, scoring and thresholds before matching
+
+A	.gitignore
+A	DATA_INVENTORY.md
+A	FREEZE.txt
+A	PRIOR_ART.md
+A	data_raw/SHA256SUMS
+A	src/fetch_ukho.py
+9eff0ca 2026-12-12 08:30:15 -0500 Parser and gazetteer; pre-outcome amendments A1-A6
+
+A	FREEZE_AMENDMENTS.txt
+M	data_raw/SHA256SUMS
+A	src/gazetteer.py
+A	src/parse_hmso.py
+bf45c8a 2026-12-12 08:32:16 -0500 Linking (A7 strict detection) and Q1/Q2 analysis code, before first run
+
+M	FREEZE_AMENDMENTS.txt
+A	src/link.py
+A	src/q1q2.py
+ca412ea 2026-12-12 08:34:09 -0500 Q1/Q2 results; exploratory rotation scan; Q3 code before first run
+
+A	results/controls_strict.csv
+A	results/explore_rotation.json
+A	results/q1q2.json
+A	src/explore_rotation.py
+A	src/q3.py
+fb9afe9 2026-12-12 08:50:35 -0500 A8 presence-aware calibration, A9 drop already-found losses; first Q3 outputs
+
+M	FREEZE_AMENDMENTS.txt
+A	results/candidates.csv
+A	results/candidates_A8.csv
+A	results/candidates_A8hi.csv
+A	results/candidates_all_scored.csv
+A	results/candidates_all_scored_A8.csv
+A	results/candidates_all_scored_A8hi.csv
+A	results/log_q3_A8.txt
+A	results/log_q3_A8hi.txt
+A	results/log_q3_frozen.txt
+A	results/presence_q.json
+A	results/q3_summary.json
+A	results/q3_summary_A8.json
+A	results/q3_summary_A8hi.json
+A	src/presence.py
+M	src/q3.py
+765c600 2026-12-12 09:11:26 -0500 Q1-Q3 results, robustness, figure, draft REPORT
+
+A	REPORT.md
+M	results/candidates.csv
+M	results/candidates_all_scored.csv
+M	results/candidates_all_scored_A8.csv
+M	results/candidates_all_scored_A8hi.csv
+A	results/fig1_declination_test.png
+M	results/log_q3_A8.txt
+M	results/log_q3_A8hi.txt
+M	results/log_q3_frozen.txt
+M	results/q3_summary.json
+M	results/q3_summary_A8.json
+M	results/q3_summary_A8hi.json
+A	results/robust_physical.json
+A	src/figures.py
+A	src/robust_physical.py
+d2d3311 2026-12-12 09:19:20 -0500 README, run_all, fetch scripts
+
+M	.gitignore
+A	README.md
+A	data/hmso_losses.csv
+A	data/landmarks.csv
+A	data/losses.csv
+A	data/topo_region.npz
+A	data/ukho.csv
+A	data_raw/fetch_ukho.log
+A	data_raw/ie_wreck_inventory.csv
+A	data_raw/nh/WW1LossesBrMS1914-16.htm
+A	data_raw/nh/WW1LossesBrMS1917.htm
+A	data_raw/nh/WW1LossesBrMS1918.htm
+A	run_all.sh
+A	src/extract_topo.py
+A	src/fetch_other.sh
+14af41a 2026-12-12 09:49:28 -0500 Referee R1 fixes: re-lead on year split, geocoding A10-A12, presence A13, quarantine frozen candidates A14/A15, hygiene
+
+M	.gitignore
+M	DATA_INVENTORY.md
+M	FREEZE_AMENDMENTS.txt
+A	LICENSE
+A	LICENSE-docs
+M	PRIOR_ART.md
+M	README.md
+M	REPORT.md
+M	data/landmarks.csv
+M	data/losses.csv
+D	data/ukho.csv
+M	data_raw/SHA256SUMS
+D	data_raw/ie_wreck_inventory.csv
+D	data_raw/nh/WW1LossesBrMS1914-16.htm
+D	data_raw/nh/WW1LossesBrMS1917.htm
+D	data_raw/nh/WW1LossesBrMS1918.htm
+A	referee/RESPONSE_R1.md
+D	results/candidates.csv
+D	results/candidates_A8hi.csv
+D	results/candidates_all_scored.csv
+D	results/candidates_all_scored_A8.csv
+D	results/candidates_all_scored_A8hi.csv
+A	results/candidates_all_scored_q08.csv
+A	results/candidates_all_scored_q31.csv
+A	results/candidates_q08.csv
+R100	results/candidates_A8.csv	results/candidates_q31.csv
+M	results/controls_strict.csv
+M	results/explore_rotation.json
+M	results/fig1_declination_test.png
+A	results/log_q1q2.txt
+M	results/log_q3_frozen.txt
+R054	results/log_q3_A8.txt	results/log_q3_q08.txt
+R053	results/log_q3_A8hi.txt	results/log_q3_q31.txt
+M	results/presence_q.json
+M	results/q1q2.json
+M	results/q3_summary.json
+R054	results/q3_summary_A8.json	results/q3_summary_q08.json
+R053	results/q3_summary_A8hi.json	results/q3_summary_q31.json
+M	results/robust_physical.json
+A	results/robust_r1.json
+M	run_all.sh
+M	src/fetch_other.sh
+M	src/figures.py
+M	src/gazetteer.py
+M	src/presence.py
+M	src/q3.py
+A	src/robust_r1.py
+5d7c75e 2026-12-12 09:49:38 -0500 Track referee R1 report
+
+M	.gitignore
+A	referee/REFEREE_REPORT_R1.md
+c07fe87 2026-12-12 09:55:54 -0500 Referee R2 (no FATAL): rewording, by-period subsets, A16
+
+M	.gitignore
+M	FREEZE_AMENDMENTS.txt
+M	PRIOR_ART.md
+M	README.md
+M	REPORT.md
+A	referee/REFEREE_REPORT_R2.md
+A	referee/RESPONSE_R2.md
+D	results/candidates_all_scored_q08.csv
+D	results/candidates_all_scored_q31.csv
+D	results/candidates_q08.csv
+D	results/candidates_q31.csv
+M	results/robust_r1.json
+M	src/q3.py
+M	src/robust_r1.py

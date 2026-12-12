@@ -1,0 +1,53 @@
+FREEZE_AMENDMENTS: all made 2026-12-12 BEFORE any reported position was compared with a wreck position.
+They come only from reading the parser and gazetteer output (landmark names and their GeoNames matches); no wreck data was used.
+
+A1 (parser) Bearings spelled out in full ("West", "North") map to the cardinal points. The 32-point compass rule is unchanged.
+A2 (gazetteer) A landmark is FOREIGN, and excluded, if its name is a country or a city of 15k+ people outside the region
+   (GeoNames cities15000 / countryInfo), unless the same name has an in-region city of 15k+ or an in-region sea-feature match.
+   Why: Mediterranean landmarks (Malta, Alexandria, Algiers) were matching hamlets inside the region.
+A3 (gazetteer) A landmark match must have sea (SRTM15+ V2.7 1-arcmin, z<0) within 5 km. Why: inland homonyms (Port Mahon -> Sheffield).
+A4 (gazetteer) The exact base name is looked up first. The generic suffixes (point/head/island/rock/bank/...) are tried only if the
+   base name finds nothing. Why: "Cromer" was matching a "Cromer Point" in Yorkshire.
+A5 (gazetteer) A lightvessel landmark ("... LV") may match only sea features (cape/point/lighthouse/island/rock/bank/shoal),
+   never a town. Why: "Maas LV" was matching a village in Donegal.
+A6 (gazetteer) Feature classes outside the cape/lighthouse/island/bank/populated-place/harbour tiers are not accepted.
+   Why: "Linosa" was matching a hill in Norway.
+Residual geocoding errors remain possible. They add the same noise to both the TRUE and the MAG readings, so they cannot favour either one in the paired test.
+A7 (controls; made after counting records by type, before any distance was computed) DETECTED now means original_s or last_senso
+   is a sensor or diver type. The frozen "or last_detec is a year" clause also admitted 119 linked records whose sensor fields are
+   "None reported". Those are most likely charted reported positions (PA), not surveyed wrecks, so they would bias the test toward
+   whichever reading the charting used. The primary analysis uses the strict definition: 326 Tier B controls, 218 at range >= 5 nm,
+   Tier A n=8. The frozen loose definition (445, 329 at >= 5 nm) is reported as a sensitivity check.
+   NOTE: Tier A is only 8 strong-ID controls because the UKHO text fields are cut off at about 190 characters. The Tier A
+   direction requirement in section 6 is kept as frozen, but it has little power.
+
+--- POST-OUTCOME amendments (made after Q1/Q2 and the first Q3 run had been seen; reported as such) ---
+A8 (Q3 calibration) In the frozen Q3, every control's wreck is in the pool by construction. eta was driven to the bottom of its grid (1e-7), so
+   calibrated probabilities assume each unmatched loss has its wreck among the unnamed detected wrecks. That over-states them.
+   Fix: (i) the eta grid is widened to 1e-14..1. (ii) q, the fraction of unmatched losses whose wreck is in the unnamed detected pool, is estimated
+   as the excess of unnamed wrecks within 3 nm of the predicted point over a pseudo-report background (same landmark and range,
+   bearing rotated ±30° and ±45°, sea points only). Validation on controls gives q=0.74 (ideal 1.0). Unmatched losses give q=0.10
+   [95% CI -0.12, 0.33], or 0.14 when scaled by the validation. A first ring-background estimator failed validation (6.8) and was discarded.
+   (iii) eta is re-tuned and calibration re-run, with each control's wreck removed from the pool with probability 1-q (10 random draws).
+   Headline probabilities use q=0.14. q=0.44 (upper CI, scaled) is a sensitivity check. The frozen run (q=1) is reported unchanged alongside.
+EXPLORATORY (not a decision input): the best-fit rotation scan is in results/explore_rotation.json.
+A9 (Q3 loss list, post-outcome) A loss is also dropped from Q3 if its name and date (±3 days) match ANY detected UKHO record. Before this,
+   losses with two UKHO records (one detected, so the link was not unique) entered as "unmatched". Examples: ORFORDNESS, CALCHAS.
+   Those wrecks are already found and named, so they are not candidates.
+
+--- Referee round 1 fixes (post-outcome; reported as such) ---
+A10 (gazetteer) Every accepted coastal homonym of a landmark name, in any tier, must lie within 15 km of the chosen point; otherwise the landmark is AMBIGUOUS.
+    Why: "Gibraltar" and "Dunkirk" resolved to Norwegian islets that outranked English villages of the same name.
+A11 (gazetteer) "Lt" (light) is treated like "LV": sea features only. Why: "Morecambe Lt" resolved to the town.
+A12 (gazetteer) Names that differ only by spacing ("MineHead" / "Mine Head") are looked up together, so A10 applies to them.
+    Cost: "Mine Head" (Waterford) also becomes ambiguous and is dropped.
+    Effect on Q1: controls 326 -> 316, primary 218 -> 209. f_mag 0.702 -> 0.708.
+A13 (presence) presence.py uses the same A9-filtered loss set as Q3 (578 losses in scope). The rescaling by the 0.73 control validation is dropped.
+    q is reported as not determinable (0.08, 95% CI -0.14 to 0.31). Q3 is reported at q=0.08 and q=0.31.
+A14 (outputs) The frozen q=1 candidate files are no longer released. They over-state probabilities, list war-grave-flagged records, and
+    were partly built on mis-geocoded landmarks. Only their calibration summary (results/q3_summary.json) is kept.
+A15 (FREEZE section 9) The promised Historic England designated-site flag was not implemented. No candidate reaches the reporting
+    threshold, so no candidate table is published with positions.
+A16 (round 2) The gufm1 sensitivity check promised in FREEZE section 6 was dropped (not run). For 1914–18, IGRF-14 (DGRF) is the standard model.
+    The candidate tables (results/candidates*.csv) are not released. They list ship names next to war-grave flags, and no row reaches the threshold.
+    Their summaries (q3_summary_q08/_q31.json) are kept.

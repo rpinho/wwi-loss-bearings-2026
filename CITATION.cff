@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this release, please cite it as below."
+title: "Magnetic or true? Testing WWI ship-loss bearings against 316 charted wrecks"
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/rpinho/wwi-loss-bearings-2026"
+keywords:
+  - shipwrecks
+  - maritime archaeology
+  - magnetic declination
+  - IGRF
+  - First World War
+  - UKHO
+abstract: >-
+  A pre-registered test of whether range-and-bearing loss positions in HMSO "British Vessels Lost at Sea 1914-18"
+  should be plotted as magnetic or true, against 316 UKHO-charted wrecks found by sensor or diver. The frozen decision rule
+  reports no detectable effect (its strong-identity subset has n=4). In the main control set the magnetic reading is closer
+  in 71% of 209 cases (p=1.6e-9), driven by 1917-18 (81%, median offset -17 deg vs IGRF -16.5 deg); 1914-16 is mixed.
+  No unidentified wreck reaches the reporting threshold. Text and figures CC-BY-4.0 (LICENSE-docs).

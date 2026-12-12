@@ -9,6 +9,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-12"
 license: MIT
+doi: "10.5281/zenodo.25127803"
 repository-code: "https://github.com/rpinho/wwi-loss-bearings-2026"
 keywords:
   - shipwrecks

@@ -1,5 +1,7 @@
 # Magnetic or true? Testing WWI ship-loss bearings against 316 charted wrecks
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25127803.svg)](https://doi.org/10.5281/zenodo.25127803)
+
 Most British merchant losses of 1914–18 are recorded as "D miles BEARING from LANDMARK" (HMSO, *British Vessels Lost at Sea*, 1919).
 Should that bearing be plotted from true north, or from magnetic north and then corrected by that year's compass declination?
 
